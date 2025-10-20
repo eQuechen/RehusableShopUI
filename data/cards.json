@@ -1,0 +1,132 @@
+[
+    {
+        "element-id" : "1",
+        "card-url-image": "./img/",
+        "card-title": "Gafas de sol Design P8962",
+        "card-description": "El diseño más exclusivo, destaca con una mirada digna de la alfombra roja.",
+        "card-price": 260.91,
+        "aditional-info": {
+            "glass-color": "Gris",
+            "mirror-color": "Azul",
+            "prescription-lenses": "si",
+            "filter": "3"
+        }
+    },
+    {
+        "element-id" : "2",
+        "card-url-image": "./img/",
+        "card-title": "Ray-Ban Aviator Classic RB3025",
+        "card-description": "Gafas de sol graduables estilo aviador con montura dorada y lentes verdes.",
+        "card-price": 174.86,
+        "aditional-info": {
+            "glass-color": "Verde",
+            "mirror-color": "No espejado",
+            "prescription-lenses": "si",
+            "filter": "3"
+        }
+    },
+    {
+        "element-id" : "3",
+        "card-url-image": "./img/",
+        "card-title": "Polaroid Aviator PLD 1017/S",
+        "card-description": "Diseño ligero metálico con lentes polarizadas para máxima protección.",
+        "card-price": 189.27,
+        "aditional-info": {
+            "glass-color": "Gris",
+            "mirror-color": "Plata",
+            "prescription-lenses": "si",
+            "filter": "3"
+        }
+    },
+    {
+        "element-id" : "4",
+        "card-url-image": "./img/",
+        "card-title": "Maui Jim STONE SHACK B862",
+        "card-description": "Equipadas con cristales polarizados de alta calidad, ofrecen una claridad óptima.",
+        "card-price": 200.11,
+        "aditional-info": {
+            "glass-color": "Gris",
+            "mirror-color": "Azul",
+            "prescription-lenses": "si",
+            "filter": "3"
+        }
+    },
+    {
+        "element-id" : "5",
+        "card-url-image": "./img/",
+        "card-title": "Carrera Aviador Speed 2",
+        "card-description": "Montura metálica robusta y lentes espejadas para un look deportivo.",
+        "card-price": 210.16,
+        "aditional-info": {
+            "glass-color": "Azul",
+            "mirror-color": "Azul espejado",
+            "prescription-lenses": "si",
+            "filter": "3"
+        }
+    },
+    {
+        "element-id" : "6",
+        "card-url-image": "./img/",
+        "card-title": "Ray-Ban Aviator Mirror RB3025",
+        "card-description": "Versión espejada de las icónicas Aviator, perfectas para graduación solar.",
+        "card-price": 199.99,
+        "aditional-info": {
+            "glass-color": "Plateado",
+            "mirror-color": "Plateado espejado",
+            "prescription-lenses": "si",
+            "filter": "3"
+        }
+    },
+    {
+        "element-id" : "7",
+        "card-url-image": "./img/",
+        "card-title": "Gafas de sol Longchamp LO174S",
+        "card-description": "Si te gusta ir a la moda, las gafas más trendy te están esperando.",
+        "card-price": 127.89,
+        "aditional-info": {
+            "glass-color": "Amarillo",
+            "mirror-color": "No espejado",
+            "prescription-lenses": "si",
+            "filter": "3"
+        }
+    },
+    {
+        "element-id" : "8",
+        "card-url-image": "./img/",
+        "card-title": "Gafas de sol Porsche Design P8478",
+        "card-description": "Dicen que los clásicos no pasan de moda. Por eso, una apuesta segura.",
+        "card-price": 299.99,
+        "aditional-info": {
+            "glass-color": "Azul",
+            "mirror-color": "No espejado",
+            "prescription-lenses": "si",
+            "filter": "1"
+        }
+    },
+    {
+        "element-id" : "9",
+        "card-url-image": "./img/",
+        "card-title": "Gafas de sol Liu Jo LJ804S",
+        "card-description": "Disfruta de los últimos estilos,colores y materiales.",
+        "card-price": 111.99,
+        "aditional-info": {
+            "glass-color": "Marrón",
+            "mirror-color": "No espejado",
+            "prescription-lenses": "si",
+            "filter": "3"
+        }
+    },
+    {
+        "element-id" : "10",
+        "card-url-image": "./img/",
+        "card-title": "Gafas de sol Karl Lagerfeld KL6179S",
+        "card-description": "Materiales que favorecen una moda tan moderna como la tuya.",
+        "card-price": 157.69,
+        "aditional-info": {
+            "glass-color": "Gris",
+            "mirror-color": "No espejado",
+            "prescription-lenses": "si",
+            "filter": "3"
+        }
+    }
+]

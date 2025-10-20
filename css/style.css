@@ -1,0 +1,48 @@
+#cards-container .mb-3 {
+    max-width: 580px;
+    margin: auto;
+    margin-top: 25px;
+}
+
+img{
+    object-fit: contain;
+}
+
+.icon-link-hover {
+    --bs-icon-link-transform: translate3d(0, -.125rem, 0);
+    margin-bottom: 1rem;
+}
+
+#modalForm .progress,
+#modalConfirm .progress {
+    height: 1.3rem;
+}
+
+#modalFormBody,
+#modalConfirmBody {
+    min-height: 452px;
+}
+
+#totalPrice {
+    min-width: 90px;
+}
+
+
+@media (max-width: 767px) {
+    .cust-sm-h {
+        max-height: 93vh;
+        min-height: 452px;
+        overflow: auto;
+    }
+}
+
+.modal-height {
+    max-height: 92vh;
+    min-height: 683px;
+    overflow: auto;
+}
+
+.img-h {
+    min-height: 102px;
+    max-height: 512px;
+}
